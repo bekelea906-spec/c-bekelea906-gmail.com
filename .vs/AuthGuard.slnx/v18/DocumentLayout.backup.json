@@ -1,0 +1,428 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Administrator\\source\\repos\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Administrator\\source\\repos\\AuthGuard.Infrastructure\\Migrations\\20260428084756_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:AuthGuard.Infrastructure\\Migrations\\20260428084756_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{829BA4DF-D5E7-30CC-56F4-835C76FC8690}|AuthGuard.Infrastructure\\AuthGuard.Infrastructure.csproj|c:\\users\\administrator\\source\\repos\\authguard.infrastructure\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{829BA4DF-D5E7-30CC-56F4-835C76FC8690}|AuthGuard.Infrastructure\\AuthGuard.Infrastructure.csproj|solutionrelative:authguard.infrastructure\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{829BA4DF-D5E7-30CC-56F4-835C76FC8690}|AuthGuard.Infrastructure\\AuthGuard.Infrastructure.csproj|c:\\users\\administrator\\source\\repos\\authguard.infrastructure\\authguard.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{829BA4DF-D5E7-30CC-56F4-835C76FC8690}|AuthGuard.Infrastructure\\AuthGuard.Infrastructure.csproj|solutionrelative:authguard.infrastructure\\authguard.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B717987-285A-638D-28ED-3516DC9BD881}|AuthGuard.Domain\\AuthGuard.Domain.csproj|c:\\users\\administrator\\source\\repos\\authguard.domain\\enums\\recordstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B717987-285A-638D-28ED-3516DC9BD881}|AuthGuard.Domain\\AuthGuard.Domain.csproj|solutionrelative:authguard.domain\\enums\\recordstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B717987-285A-638D-28ED-3516DC9BD881}|AuthGuard.Domain\\AuthGuard.Domain.csproj|c:\\users\\administrator\\source\\repos\\authguard.domain\\entities\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B717987-285A-638D-28ED-3516DC9BD881}|AuthGuard.Domain\\AuthGuard.Domain.csproj|solutionrelative:authguard.domain\\entities\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B717987-285A-638D-28ED-3516DC9BD881}|AuthGuard.Domain\\AuthGuard.Domain.csproj|c:\\users\\administrator\\source\\repos\\authguard.domain\\dtos\\userdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B717987-285A-638D-28ED-3516DC9BD881}|AuthGuard.Domain\\AuthGuard.Domain.csproj|solutionrelative:authguard.domain\\dtos\\userdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB712113-C4B5-830B-1D91-365BE60FF1A1}|AuthGuard.API\\AuthGuard.API.csproj|c:\\users\\administrator\\source\\repos\\authguard.api\\controllers\\privilegescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB712113-C4B5-830B-1D91-365BE60FF1A1}|AuthGuard.API\\AuthGuard.API.csproj|solutionrelative:authguard.api\\controllers\\privilegescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB712113-C4B5-830B-1D91-365BE60FF1A1}|AuthGuard.API\\AuthGuard.API.csproj|c:\\users\\administrator\\source\\repos\\authguard.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB712113-C4B5-830B-1D91-365BE60FF1A1}|AuthGuard.API\\AuthGuard.API.csproj|solutionrelative:authguard.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB712113-C4B5-830B-1D91-365BE60FF1A1}|AuthGuard.API\\AuthGuard.API.csproj|c:\\users\\administrator\\source\\repos\\authguard.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{DB712113-C4B5-830B-1D91-365BE60FF1A1}|AuthGuard.API\\AuthGuard.API.csproj|solutionrelative:authguard.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB712113-C4B5-830B-1D91-365BE60FF1A1}|AuthGuard.API\\AuthGuard.API.csproj|c:\\users\\administrator\\source\\repos\\authguard.api\\controllers\\rolescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB712113-C4B5-830B-1D91-365BE60FF1A1}|AuthGuard.API\\AuthGuard.API.csproj|solutionrelative:authguard.api\\controllers\\rolescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB712113-C4B5-830B-1D91-365BE60FF1A1}|AuthGuard.API\\AuthGuard.API.csproj|c:\\users\\administrator\\source\\repos\\authguard.api\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB712113-C4B5-830B-1D91-365BE60FF1A1}|AuthGuard.API\\AuthGuard.API.csproj|solutionrelative:authguard.api\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17510A18-520D-A2BC-C072-56FEB22D77D9}|AuthGuard.Application\\AuthGuard.Application.csproj|c:\\users\\administrator\\source\\repos\\authguard.application\\services\\privilegeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17510A18-520D-A2BC-C072-56FEB22D77D9}|AuthGuard.Application\\AuthGuard.Application.csproj|solutionrelative:authguard.application\\services\\privilegeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17510A18-520D-A2BC-C072-56FEB22D77D9}|AuthGuard.Application\\AuthGuard.Application.csproj|c:\\users\\administrator\\source\\repos\\authguard.application\\services\\roleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17510A18-520D-A2BC-C072-56FEB22D77D9}|AuthGuard.Application\\AuthGuard.Application.csproj|solutionrelative:authguard.application\\services\\roleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17510A18-520D-A2BC-C072-56FEB22D77D9}|AuthGuard.Application\\AuthGuard.Application.csproj|c:\\users\\administrator\\source\\repos\\authguard.application\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17510A18-520D-A2BC-C072-56FEB22D77D9}|AuthGuard.Application\\AuthGuard.Application.csproj|solutionrelative:authguard.application\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17510A18-520D-A2BC-C072-56FEB22D77D9}|AuthGuard.Application\\AuthGuard.Application.csproj|c:\\users\\administrator\\source\\repos\\authguard.application\\authguard.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{17510A18-520D-A2BC-C072-56FEB22D77D9}|AuthGuard.Application\\AuthGuard.Application.csproj|solutionrelative:authguard.application\\authguard.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17510A18-520D-A2BC-C072-56FEB22D77D9}|AuthGuard.Application\\AuthGuard.Application.csproj|c:\\users\\administrator\\source\\repos\\authguard.application\\interfaces\\iprivilegeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17510A18-520D-A2BC-C072-56FEB22D77D9}|AuthGuard.Application\\AuthGuard.Application.csproj|solutionrelative:authguard.application\\interfaces\\iprivilegeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17510A18-520D-A2BC-C072-56FEB22D77D9}|AuthGuard.Application\\AuthGuard.Application.csproj|c:\\users\\administrator\\source\\repos\\authguard.application\\interfaces\\iroleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17510A18-520D-A2BC-C072-56FEB22D77D9}|AuthGuard.Application\\AuthGuard.Application.csproj|solutionrelative:authguard.application\\interfaces\\iroleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17510A18-520D-A2BC-C072-56FEB22D77D9}|AuthGuard.Application\\AuthGuard.Application.csproj|c:\\users\\administrator\\source\\repos\\authguard.application\\interfaces\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17510A18-520D-A2BC-C072-56FEB22D77D9}|AuthGuard.Application\\AuthGuard.Application.csproj|solutionrelative:authguard.application\\interfaces\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B717987-285A-638D-28ED-3516DC9BD881}|AuthGuard.Domain\\AuthGuard.Domain.csproj|c:\\users\\administrator\\source\\repos\\authguard.domain\\entities\\roleprivilege.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B717987-285A-638D-28ED-3516DC9BD881}|AuthGuard.Domain\\AuthGuard.Domain.csproj|solutionrelative:authguard.domain\\entities\\roleprivilege.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B717987-285A-638D-28ED-3516DC9BD881}|AuthGuard.Domain\\AuthGuard.Domain.csproj|c:\\users\\administrator\\source\\repos\\authguard.domain\\entities\\userrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B717987-285A-638D-28ED-3516DC9BD881}|AuthGuard.Domain\\AuthGuard.Domain.csproj|solutionrelative:authguard.domain\\entities\\userrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B717987-285A-638D-28ED-3516DC9BD881}|AuthGuard.Domain\\AuthGuard.Domain.csproj|c:\\users\\administrator\\source\\repos\\authguard.domain\\entities\\privilege.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B717987-285A-638D-28ED-3516DC9BD881}|AuthGuard.Domain\\AuthGuard.Domain.csproj|solutionrelative:authguard.domain\\entities\\privilege.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B717987-285A-638D-28ED-3516DC9BD881}|AuthGuard.Domain\\AuthGuard.Domain.csproj|c:\\users\\administrator\\source\\repos\\authguard.domain\\entities\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B717987-285A-638D-28ED-3516DC9BD881}|AuthGuard.Domain\\AuthGuard.Domain.csproj|solutionrelative:authguard.domain\\entities\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B717987-285A-638D-28ED-3516DC9BD881}|AuthGuard.Domain\\AuthGuard.Domain.csproj|c:\\users\\administrator\\source\\repos\\authguard.domain\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B717987-285A-638D-28ED-3516DC9BD881}|AuthGuard.Domain\\AuthGuard.Domain.csproj|solutionrelative:authguard.domain\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B717987-285A-638D-28ED-3516DC9BD881}|AuthGuard.Domain\\AuthGuard.Domain.csproj|c:\\users\\administrator\\source\\repos\\authguard.domain\\authguard.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{1B717987-285A-638D-28ED-3516DC9BD881}|AuthGuard.Domain\\AuthGuard.Domain.csproj|solutionrelative:authguard.domain\\authguard.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "20260428084756_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\AuthGuard.Infrastructure\\Migrations\\20260428084756_InitialCreate.cs",
+              "RelativeDocumentMoniker": "AuthGuard.Infrastructure\\Migrations\\20260428084756_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\AuthGuard.Infrastructure\\Migrations\\20260428084756_InitialCreate.cs",
+              "RelativeToolTip": "AuthGuard.Infrastructure\\Migrations\\20260428084756_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T08:47:57.186Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\AuthGuard.Domain\\Entities\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "AuthGuard.Domain\\Entities\\BaseEntity.cs",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\AuthGuard.Domain\\Entities\\BaseEntity.cs",
+              "RelativeToolTip": "AuthGuard.Domain\\Entities\\BaseEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T08:01:56.704Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "RecordStatus.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\AuthGuard.Domain\\Enums\\RecordStatus.cs",
+              "RelativeDocumentMoniker": "AuthGuard.Domain\\Enums\\RecordStatus.cs",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\AuthGuard.Domain\\Enums\\RecordStatus.cs",
+              "RelativeToolTip": "AuthGuard.Domain\\Enums\\RecordStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T08:03:36.894Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AuthGuard.Infrastructure",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\AuthGuard.Infrastructure\\AuthGuard.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "AuthGuard.Infrastructure\\AuthGuard.Infrastructure.csproj",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\AuthGuard.Infrastructure\\AuthGuard.Infrastructure.csproj",
+              "RelativeToolTip": "AuthGuard.Infrastructure\\AuthGuard.Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-28T08:07:17.616Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\AuthGuard.Infrastructure\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "AuthGuard.Infrastructure\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\AuthGuard.Infrastructure\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "AuthGuard.Infrastructure\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAA8wCEAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T08:07:30.951Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UserDTOs.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\AuthGuard.Domain\\DTOs\\UserDTOs.cs",
+              "RelativeDocumentMoniker": "AuthGuard.Domain\\DTOs\\UserDTOs.cs",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\AuthGuard.Domain\\DTOs\\UserDTOs.cs",
+              "RelativeToolTip": "AuthGuard.Domain\\DTOs\\UserDTOs.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T08:06:14.313Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PrivilegesController.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\AuthGuard.API\\Controllers\\PrivilegesController.cs",
+              "RelativeDocumentMoniker": "AuthGuard.API\\Controllers\\PrivilegesController.cs",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\AuthGuard.API\\Controllers\\PrivilegesController.cs",
+              "RelativeToolTip": "AuthGuard.API\\Controllers\\PrivilegesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T08:14:00.115Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\AuthGuard.API\\appsettings.json",
+              "RelativeDocumentMoniker": "AuthGuard.API\\appsettings.json",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\AuthGuard.API\\appsettings.json",
+              "RelativeToolTip": "AuthGuard.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-28T08:11:04.378Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\AuthGuard.API\\Program.cs",
+              "RelativeDocumentMoniker": "AuthGuard.API\\Program.cs",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\AuthGuard.API\\Program.cs",
+              "RelativeToolTip": "AuthGuard.API\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T07:56:42.843Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "RolesController.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\AuthGuard.API\\Controllers\\RolesController.cs",
+              "RelativeDocumentMoniker": "AuthGuard.API\\Controllers\\RolesController.cs",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\AuthGuard.API\\Controllers\\RolesController.cs",
+              "RelativeToolTip": "AuthGuard.API\\Controllers\\RolesController.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAIwF4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T08:13:34.058Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\AuthGuard.API\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "AuthGuard.API\\Controllers\\UsersController.cs",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\AuthGuard.API\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "AuthGuard.API\\Controllers\\UsersController.cs",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAIwG8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T08:12:34.163Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "PrivilegeService.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\AuthGuard.Application\\Services\\PrivilegeService.cs",
+              "RelativeDocumentMoniker": "AuthGuard.Application\\Services\\PrivilegeService.cs",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\AuthGuard.Application\\Services\\PrivilegeService.cs",
+              "RelativeToolTip": "AuthGuard.Application\\Services\\PrivilegeService.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAIwFIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T08:10:36.254Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "RoleService.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\AuthGuard.Application\\Services\\RoleService.cs",
+              "RelativeDocumentMoniker": "AuthGuard.Application\\Services\\RoleService.cs",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\AuthGuard.Application\\Services\\RoleService.cs",
+              "RelativeToolTip": "AuthGuard.Application\\Services\\RoleService.cs",
+              "ViewState": "AgIAAG8AAAAAAAAAAAAIwJAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T08:10:12.761Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\AuthGuard.Application\\Services\\UserService.cs",
+              "RelativeDocumentMoniker": "AuthGuard.Application\\Services\\UserService.cs",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\AuthGuard.Application\\Services\\UserService.cs",
+              "RelativeToolTip": "AuthGuard.Application\\Services\\UserService.cs",
+              "ViewState": "AgIAALkAAAAAAAAAAAAIwNoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T08:09:43.656Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AuthGuard.Application",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\AuthGuard.Application\\AuthGuard.Application.csproj",
+              "RelativeDocumentMoniker": "AuthGuard.Application\\AuthGuard.Application.csproj",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\AuthGuard.Application\\AuthGuard.Application.csproj",
+              "RelativeToolTip": "AuthGuard.Application\\AuthGuard.Application.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-28T08:09:26.933Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "IPrivilegeService.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\AuthGuard.Application\\Interfaces\\IPrivilegeService.cs",
+              "RelativeDocumentMoniker": "AuthGuard.Application\\Interfaces\\IPrivilegeService.cs",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\AuthGuard.Application\\Interfaces\\IPrivilegeService.cs",
+              "RelativeToolTip": "AuthGuard.Application\\Interfaces\\IPrivilegeService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T08:09:12.613Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "IRoleService.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\AuthGuard.Application\\Interfaces\\IRoleService.cs",
+              "RelativeDocumentMoniker": "AuthGuard.Application\\Interfaces\\IRoleService.cs",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\AuthGuard.Application\\Interfaces\\IRoleService.cs",
+              "RelativeToolTip": "AuthGuard.Application\\Interfaces\\IRoleService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T08:08:52.376Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "IUserService.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\AuthGuard.Application\\Interfaces\\IUserService.cs",
+              "RelativeDocumentMoniker": "AuthGuard.Application\\Interfaces\\IUserService.cs",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\AuthGuard.Application\\Interfaces\\IUserService.cs",
+              "RelativeToolTip": "AuthGuard.Application\\Interfaces\\IUserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T08:08:25.567Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "RolePrivilege.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\AuthGuard.Domain\\Entities\\RolePrivilege.cs",
+              "RelativeDocumentMoniker": "AuthGuard.Domain\\Entities\\RolePrivilege.cs",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\AuthGuard.Domain\\Entities\\RolePrivilege.cs",
+              "RelativeToolTip": "AuthGuard.Domain\\Entities\\RolePrivilege.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T08:05:52.954Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "UserRole.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\AuthGuard.Domain\\Entities\\UserRole.cs",
+              "RelativeDocumentMoniker": "AuthGuard.Domain\\Entities\\UserRole.cs",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\AuthGuard.Domain\\Entities\\UserRole.cs",
+              "RelativeToolTip": "AuthGuard.Domain\\Entities\\UserRole.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T08:05:26.489Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Privilege.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\AuthGuard.Domain\\Entities\\Privilege.cs",
+              "RelativeDocumentMoniker": "AuthGuard.Domain\\Entities\\Privilege.cs",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\AuthGuard.Domain\\Entities\\Privilege.cs",
+              "RelativeToolTip": "AuthGuard.Domain\\Entities\\Privilege.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T08:05:09.048Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Role.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\AuthGuard.Domain\\Entities\\Role.cs",
+              "RelativeDocumentMoniker": "AuthGuard.Domain\\Entities\\Role.cs",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\AuthGuard.Domain\\Entities\\Role.cs",
+              "RelativeToolTip": "AuthGuard.Domain\\Entities\\Role.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T08:04:46.222Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\AuthGuard.Domain\\Entities\\User.cs",
+              "RelativeDocumentMoniker": "AuthGuard.Domain\\Entities\\User.cs",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\AuthGuard.Domain\\Entities\\User.cs",
+              "RelativeToolTip": "AuthGuard.Domain\\Entities\\User.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAIwD4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T08:04:09.315Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "AuthGuard.Domain",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\AuthGuard.Domain\\AuthGuard.Domain.csproj",
+              "RelativeDocumentMoniker": "AuthGuard.Domain\\AuthGuard.Domain.csproj",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\AuthGuard.Domain\\AuthGuard.Domain.csproj",
+              "RelativeToolTip": "AuthGuard.Domain\\AuthGuard.Domain.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-28T08:00:21.289Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
